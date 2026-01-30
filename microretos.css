@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+/* COLORES RETRO */
+:root {
+    --azul: #0047ff;
+    --amarillo: #ffe600;
+    --rojo: #ff1e1e;
+    --negro: #000;
+    --blanco: #fff;
+}
+
+/* BODY */
+body {
+    background: var(--amarillo);
+    color: var(--negro);
+}
+
+/* HEADER */
+header {
+    background: var(--azul);
+    border-bottom: 5px solid var(--rojo);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    color: var(--amarillo);
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    text-shadow: 2px 2px var(--rojo);
+}
+
+.titulo-de-pagina {
+    color: var(--blanco);
+    font-size: 28px;
+    text-shadow: 3px 3px var(--rojo);
+}
+
+.login {
+    color: var(--amarillo);
+    background: var(--rojo);
+    border: 2px solid var(--amarillo);
+    padding: 8px 14px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login:hover {
+    background: var(--amarillo);
+    color: var(--negro);
+}
+
+/* LAYOUT */
+main {
+    display: grid;
+    grid-template-columns: 60px 1fr 200px;
+    gap: 20px;
+    padding: 20px;
+    transition: grid-template-columns 0.3s steps(5);
+}
+
+/* AL PASAR EL MOUSE */
+main:hover {
+    grid-template-columns: 200px 1fr 200px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: var(--azul);
+    border: 3px solid var(--rojo);
+    overflow: hidden;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: var(--amarillo);
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.2s steps(3);
+}
+
+/* TEXTO APARECE */
+main:hover .sidebar a {
+    opacity: 1;
+}
+
+.sidebar a:hover {
+    background: var(--rojo);
+    color: var(--blanco);
+}
+
+/* JUEGOS */
+section {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+section a {
+    background: var(--rojo);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 4px solid var(--azul);
+    box-shadow: 4px 4px var(--negro);
+}
+
+section a:hover {
+    background: var(--amarillo);
+    color: var(--negro);
+    transform: translate(-2px, -2px);
+}
+
+/* ANUNCIOS */
+.ads {
+    background: var(--azul);
+    color: var(--blanco);
+    padding: 15px;
+    border: 3px solid var(--rojo);
+    text-align: center;
+}
